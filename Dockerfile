@@ -43,7 +43,7 @@ apt-get update
 
 apt-get install --yes --no-install-recommends \
   "apt-transport-https=2.8.4ubuntu0.1" \
-  "ca-certificates=20260816ubuntu0.24.04.2" \
+  "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
   "gettext=0.21-14ubuntu2" \
   "git=1:2.43.0-1ubuntu7.4" \
