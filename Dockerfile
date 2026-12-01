@@ -43,7 +43,7 @@ apt-get update
 
 apt-get install --yes --no-install-recommends \
   "apt-transport-https=2.8.4ubuntu0.1" \
-  "ca-certificates=20260816ubuntu0.24.04.2" \
+  "ca-certificates=20261130ubuntu0.24.04.1" \
   "curl=8.5.0-2ubuntu10.16" \
   "gettext=0.21-14ubuntu2" \
   "git=1:2.43.0-1ubuntu7.4" \
@@ -51,7 +51,7 @@ apt-get install --yes --no-install-recommends \
   "gpg=2.4.4-2ubuntu17.6" \
   "gzip=1.12-1ubuntu3.2" \
   "jq=1.7.1-3ubuntu0.24.04.2" \
-  "libicu-dev=74.2-1ubuntu3.1" \
+  "libicu-dev=74.2-1ubuntu3.2" \
   "libsqlite3-0=3.45.1-1ubuntu2.11" \
   "libsqlite3-dev=3.45.1-1ubuntu2.11" \
   "libattr1=1:2.5.2-1ubuntu0.1" \
