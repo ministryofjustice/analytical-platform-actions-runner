@@ -51,7 +51,7 @@ apt-get install --yes --no-install-recommends \
   "gpg=2.4.4-2ubuntu17.6" \
   "gzip=1.12-1ubuntu3.2" \
   "jq=1.7.1-3ubuntu0.24.04.2" \
-  "libicu-dev=74.2-1ubuntu3.1" \
+  "libicu-dev=74.2-1ubuntu3.2" \
   "libsqlite3-0=3.45.1-1ubuntu2.11" \
   "libsqlite3-dev=3.45.1-1ubuntu2.11" \
   "libattr1=1:2.5.2-1ubuntu0.1" \
