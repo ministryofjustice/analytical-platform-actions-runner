@@ -164,3 +164,10 @@ ignore:
   # Microsoft.AspNetCore.WebUtilities 8.0.25 (fixed in 8.0.34) - High
   - vulnerability: GHSA-x33c-w48q-qrgc
     reason: "Bundled in Actions Runner bin/ (.NET dependency in Runner.Worker.deps.json) - not user-installable; requires upstream runner release built against Microsoft.AspNetCore.WebUtilities >= 8.0.34. exp:2027-01-01"
+  # cross-spawn 7.0.3 (fixed in 7.1.0) - Critical
+  - vulnerability: GHSA-ghv9-86vm-4v8m
+    reason: "Bundled in Actions Runner externals/node20 npm - not user-installable"
+
+  # tar 7.5.22 (fixed in 8.0.0) - High
+  - vulnerability: GHSA-25mm-r35j-6hgm
+    reason: "Bundled in Actions Runner externals/node24 npm - not user-installable"
