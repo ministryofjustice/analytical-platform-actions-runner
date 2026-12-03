@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
 
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
@@ -52,8 +52,8 @@ apt-get install --yes --no-install-recommends \
   "gzip=1.12-1ubuntu3.2" \
   "jq=1.7.1-3ubuntu0.24.04.3" \
   "libicu-dev=74.2-1ubuntu3.2" \
-  "libsqlite3-0=3.45.1-1ubuntu2.11" \
-  "libsqlite3-dev=3.45.1-1ubuntu2.11" \
+  "libsqlite3-0=3.45.1-1ubuntu2.12" \
+  "libsqlite3-dev=3.45.1-1ubuntu2.12" \
   "libattr1=1:2.5.2-1ubuntu0.1" \
   "libpcre2-8-0=10.42-4ubuntu2.2" \
   "attr=1:2.5.2-1ubuntu0.1" \
