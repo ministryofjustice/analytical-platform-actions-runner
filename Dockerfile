@@ -61,7 +61,14 @@ apt-get install --yes --no-install-recommends \
   "libncursesw6=6.4+20240113-1ubuntu2.2" \
   "libtinfo6=6.4+20240113-1ubuntu2.2" \
   "ncurses-base=6.4+20240113-1ubuntu2.2" \
-  "ncurses-bin=6.4+20240113-1ubuntu2.2"
+  "ncurses-bin=6.4+20240113-1ubuntu2.2" \
+  "bsdutils=1:2.39.3-9ubuntu6.7" \
+  "libblkid1=2.39.3-9ubuntu6.7" \
+  "libmount1=2.39.3-9ubuntu6.7" \
+  "libsmartcols1=2.39.3-9ubuntu6.7" \
+  "libuuid1=2.39.3-9ubuntu6.7" \
+  "mount=2.39.3-9ubuntu6.7" \
+  "util-linux=2.39.3-9ubuntu6.7"
 
 apt-get clean
 

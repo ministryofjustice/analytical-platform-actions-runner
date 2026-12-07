@@ -1,0 +1,11 @@
+ignore:
+  - vulnerability: GHSA-w3gc-668g-rf8f
+    package:
+      name: cross-spawn
+      location: "/actions-runner/externals/node20/**"
+    reason: Bundled in npm shipped inside the upstream actions/runner node20 external; npm is not used at runtime and no fix is available in the runner release yet.
+  - vulnerability: GHSA-9239-v992-p74f
+    package:
+      name: tar
+      location: "/actions-runner/externals/**"
+    reason: Bundled in npm shipped inside the upstream actions/runner node externals; npm is not used at runtime and no fix is available in the runner release yet.
