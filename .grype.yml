@@ -300,3 +300,18 @@ ignore:
         location: "/actions-runner/externals/node*/lib/node_modules/npm/node_modules/tar/**",
       }
     reason: "Bundled in Actions Runner externals/node20 (tar 6.2.1) and externals/node24 (tar 7.5.22) npm - not user-installable; fixed in 8.0.0. exp:2026-12-17"
+  # Microsoft.Bcl.Cryptography 10.0.13 / System.Text.Json 10.0.9 (fixed in 10.0.16) - High
+  - vulnerability: GHSA-jhxf-6qff-p2jg
+    package:
+      {
+        location: "/actions-runner/bin/**",
+      }
+    reason: "Bundled in Actions Runner bin/ (.NET dependencies Microsoft.Bcl.Cryptography 10.0.13 and System.Text.Json 10.0.9 in Runner.*.deps.json / Sdk.deps.json) - not user-installable; requires upstream runner release built against >= 10.0.16. exp:2027-01-15"
+  # System.Text.Json 10.0.9 (fixed in 10.0.16) - High
+  - vulnerability: GHSA-mr7c-36pq-2g89
+    package:
+      {
+        name: System.Text.Json,
+        location: "/actions-runner/bin/**",
+      }
+    reason: "Bundled in Actions Runner bin/ (.NET dependency System.Text.Json 10.0.9 in Runner.*.deps.json / Sdk.deps.json) - not user-installable; requires upstream runner release built against System.Text.Json >= 10.0.16. exp:2027-01-15"
