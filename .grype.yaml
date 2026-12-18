@@ -19,3 +19,23 @@ ignore:
       name: tar
       location: "/actions-runner/externals/**"
     reason: Bundled in npm shipped inside the upstream actions/runner node externals; npm is not used at runtime and no fix is available in the runner release yet.
+  - vulnerability: CVE-2026-143941
+    package:
+      name: node
+      location: "/actions-runner/externals/**"
+    reason: Node binaries bundled in the upstream actions/runner externals; no fix is available in the runner release yet.
+  - vulnerability: CVE-2026-143942
+    package:
+      name: node
+      location: "/actions-runner/externals/**"
+    reason: Node binaries bundled in the upstream actions/runner externals; no fix is available in the runner release yet.
+  - vulnerability: CVE-2026-143943
+    package:
+      name: node
+      location: "/actions-runner/externals/**"
+    reason: Node binaries bundled in the upstream actions/runner externals; no fix is available in the runner release yet.
+  - vulnerability: CVE-2026-143948
+    package:
+      name: node
+      location: "/actions-runner/externals/**"
+    reason: Node binaries bundled in the upstream actions/runner externals; no fix is available in the runner release yet.
