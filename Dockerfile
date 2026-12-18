@@ -1,6 +1,6 @@
 #checkov:skip=CKV_DOCKER_2: HEALTHCHECK not required - Health checks are implemented downstream of this image
 
-FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+FROM docker.io/library/ubuntu:24.04@sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18
 
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
@@ -17,7 +17,7 @@ ENV CONTAINER_USER="runner" \
     DEBIAN_FRONTEND="noninteractive" \
     ACTIONS_RUNNER_VERSION="2.338.2" \
     ACTIONS_RUNNER_PKG_SHA="baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40" \
-    MICROSOFT_SQL_ODBC_VERSION="18.7.1.1-1" \
+    MICROSOFT_SQL_ODBC_VERSION="18.7.2.1-1" \
     MICROSOFT_SQL_TOOLS_VERSION="18.7.1.1-1" \
     PATH="/opt/mssql-tools18/bin:${PATH}"
 
@@ -44,7 +44,7 @@ apt-get update
 apt-get install --yes --no-install-recommends \
   "apt-transport-https=2.8.4ubuntu0.1" \
   "ca-certificates=20261130ubuntu0.24.04.1" \
-  "curl=8.5.0-2ubuntu10.16" \
+  "curl=8.5.0-2ubuntu10.17" \
   "gettext=0.21-14ubuntu2" \
   "git=1:2.43.0-1ubuntu7.5" \
   "gcc=4:13.2.0-7ubuntu1" \
