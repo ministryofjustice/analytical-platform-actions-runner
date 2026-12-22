@@ -39,3 +39,8 @@ ignore:
       name: node
       location: "/actions-runner/externals/**"
     reason: Node binaries bundled in the upstream actions/runner externals; no fix is available in the runner release yet.
+  - vulnerability: GHSA-f27v-pv5m-c5g6
+    package:
+      name: http-cache-semantics
+      location: "/actions-runner/externals/**"
+    reason: Bundled in npm shipped inside the upstream actions/runner node externals; npm is not used at runtime and no fix is available in the runner release yet (fixed in 4.3.0).
